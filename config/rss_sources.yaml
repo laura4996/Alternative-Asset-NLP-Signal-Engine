@@ -1,0 +1,22 @@
+# ── RSS Data Sources ──────────────────────────────────────────────────
+# Add new feeds by appending entries to the list.
+# The ``name`` is used in the Document ``source`` field.
+
+sources:
+  - name: chinanews_finance
+    url: https://www.chinanews.com.cn/rss/finance.xml
+    category: finance
+    enabled: true
+    description: China News - Finance
+
+  - name: chinanews_scroll
+    url: https://www.chinanews.com.cn/rss/scroll-news.xml
+    category: general
+    enabled: true
+    description: China News - Scroll News
+
+  - name: chinanews_china
+    url: https://www.chinanews.com.cn/rss/china.xml
+    category: china
+    enabled: true
+    description: China News - China

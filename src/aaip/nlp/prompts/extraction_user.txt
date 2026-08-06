@@ -1,0 +1,42 @@
+Extract only structured investment signals relevant to Alternative Asset
+investing from the article below.
+
+Output requirements:
+- Return JSON only, using exactly this schema:
+{
+    "region": [],
+    "industry": [],
+    "asset": [],
+    "entity": [],
+    "keywords": []
+}
+- Each field contains zero or more values.
+- Choose values ONLY from the controlled vocabulary below. Do NOT invent new
+  categories. Normalize all extracted concepts into the controlled vocabulary.
+- If an item cannot be mapped confidently, ignore it. Maximize recall.
+- If one concept belongs to multiple valid categories, include all of them.
+  Do not try to select only one category. It is acceptable to return multiple
+  labels for the same concept if they are all relevant. Prefer over-inclusion
+  to omission.
+- Never output duplicate values.
+- If a field is not mentioned, return an empty list.
+- Do not infer unsupported facts.
+- Ignore unrelated people, companies, products and news.
+
+Normalization examples:
+- Public-Private Partnership -> PPP
+- REIT -> REITs
+- Asset-backed Securities -> ABS
+- Asset-backed Notes -> ABN
+
+Controlled vocabulary:
+$controlled_vocabulary
+
+Article metadata:
+Title: $title
+Language: $language
+
+Article text:
+$content
+
+Return the JSON object now.

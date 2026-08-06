@@ -1,0 +1,71 @@
+# Environment / secrets
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+reports/
+logs/
+*.log
+docs/*_report.md
+docs/*_results.json
+docs/test_*
+docs/sample_documents.json
+
+# Caches
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Model / binary artifacts
+*.onnx
+*.pt
+*.bin
+*.ckpt
+
+# Hugging Face cache
+huggingface/
+.huggingface/
+
+# Internal / handoff documents
+HANDOFF.md
+
+# Database
+*.db
+*.sqlite3
+
+# Docker
+.docker/
+
+# Alembic
+alembic/versions/*.pyc

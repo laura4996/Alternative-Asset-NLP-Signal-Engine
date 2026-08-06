@@ -1,0 +1,18 @@
+# ── RSS feed sources ─────────────────────────────────────
+# Add new feeds as list items under `sources`.
+
+sources:
+  - name: "China News - Finance"
+    url: "https://www.chinanews.com.cn/rss/finance.xml"
+    category: "finance"
+    enabled: true
+
+  - name: "China News - Headlines"
+    url: "https://www.chinanews.com.cn/rss/scroll-news.xml"
+    category: "headlines"
+    enabled: true
+
+  - name: "China News - China"
+    url: "https://www.chinanews.com.cn/rss/china.xml"
+    category: "china"
+    enabled: true
